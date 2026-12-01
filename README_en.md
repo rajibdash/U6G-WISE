@@ -4,7 +4,7 @@
 
 U6G-WISE (Wireless, Imaging, and Spatial Sensing of Environments) is an open dataset collected in real indoor environments in the upper 6 GHz (U6G) band. It brings together wireless measurements, camera images, and LiDAR point clouds to support research on wireless AI using real-world data.
 
-The current dataset contains **more than 44,000 valid data samples**, covering **over 20 combinations of indoor scenarios and wireless configurations**. Rather than providing only derived channel representations, U6G-WISE also makes lower-level **received OFDM symbol data** available, enabling researchers to investigate a broader range of physical-layer algorithms.
+The current dataset contains **more than 44,000 valid data samples**, covering **over 20 combinations of indoor scenarios and wireless configurations**. Rather than providing only derived channel representations, U6G-WISE also makes lower-level **received OFDM symbol data** available, enabling researchers to __investigate a broader range of physical-layer algorithms__.
 
 > **Dataset status:** U6G-WISE is under continued development. Data coverage, documentation, and examples may be expanded in subsequent releases.
 
