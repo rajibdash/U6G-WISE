@@ -21,7 +21,7 @@ The current dataset contains **more than 44,000 valid data samples**, covering *
 ```text
 
 U6G-WISE/
-├── README.md
+├── README_en.md
 ├── metadata/
 │   ├── dataset_manifest.csv
 │   └── acquisition_config.csv
