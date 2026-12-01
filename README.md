@@ -21,41 +21,65 @@ The current dataset contains **more than 44,000 valid data samples**, covering *
 ## Dataset Organization
 
 ```text
-
 U6G-WISE/
-├── README_en.md
-├── metadata/
-│   ├── dataset_manifest.csv
-│   └── acquisition_config.csv
+├── .gitignore
+├── LICENSE
+├── README.md
+├── URL.txt
+├── data/
+│   ├── Indoor/
+│   │   ├── Corridor/
+│   │   │   └── .gitkeep
+│   │   ├── Rm501/
+│   │   │   └── .gitkeep
+│   │   └── Rm502/
+│   │       └── .gitkeep
+│   └── Tx/
+│       ├── IMCS07/
+│       │   └── .gitkeep
+│       ├── IMCS14/
+│       │   └── .gitkeep
+│       ├── IMCS16/
+│       │   └── .gitkeep
+│       ├── IMCS19/
+│       │   └── .gitkeep
+│       ├── IMCS29/
+│       │   └── .gitkeep
+│       └── IMCS36/
+│           └── .gitkeep
 ├── docs/
+│   ├── .gitkeep
+│   └── dataset_structure_en.md
 ├── examples/
-    ├── multimodal/
-    ├── wireless/
-└── data/
-    ├── Indoor/
-    │   ├── Corridor/
-    │   ├── Rm501/
-    │   └── Rm502/
-    └── Tx/
-        ├── IMCS07/
-        ├── IMCS14/
-        ├── IMCS16/
-        ├── IMCS19/
-        ├── IMCS29/
-        └── IMCS36/
-
+│   ├── multimodal/
+│   │   ├── .gitkeep
+│   │   ├── README_en.md
+│   │   ├── extract_multimodal.py
+│   │   └── validate_multimodal.py
+│   └── wireless/
+│       ├── .gitkeep
+│       ├── README_en.md
+│       ├── extract_wireless.py
+│       └── validate_wireless.py
+└── metadata/
+    ├── acquisition_config.csv
+    └── dataset_manifest.csv
 ```
 
 | Path | Contents |
 |---|---|
-| `data/Indoor/` | Receive-side wireless measurements and, where available, aligned camera and LiDAR data; organized by physical location, scenario condition, and acquisition batch |
-| `data/Tx/` | Transmitter-side reference data grouped by IMCS |
+| `URL.txt` | Download URLs for the full dataset archives and additional release files |
+| `data/Indoor/` | Directory layout for receive-side wireless measurements and, where available, aligned camera and LiDAR data |
+| `data/Tx/` | Directory layout for transmitter-side reference data grouped by IMCS |
 | `metadata/dataset_manifest.csv` | Inventory of dataset files and samples |
 | `metadata/acquisition_config.csv` | Acquisition configurations associated with the released data |
-| `docs/` | Detailed documentation of dataset structure, wireless signal formats, frame structure, and multimodal alignment |
-| `examples/` | Example code for loading, validating, and processing the data |
+| `docs/dataset_structure_en.md` | Documentation of the expected extracted dataset structure and file-naming rules |
+| `examples/multimodal/` | Scripts and usage notes for extracting and validating multimodal samples |
+| `examples/wireless/` | Scripts and usage notes for extracting and validating wireless samples |
 
-For a detailed directory tree and file-naming rules, see `docs/dataset_structure_en.md` (or `docs/dataset_structure_zh.md`).
+The `.gitkeep` files preserve empty dataset directories in Git. Download the full dataset archives using `URL.txt`.
+
+For the expected extracted dataset layout and file-naming rules, see `docs/dataset_structure_en.md`.
 
 ### Receive-side data
 
