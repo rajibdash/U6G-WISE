@@ -32,10 +32,22 @@ U6G-WISE/
 │   ├── Indoor/
 │   │   ├── Corridor/
 │   │   │   └── .gitkeep
+|   |   |   ├── LOS_moving/
+|   |   |   ├── LOS_static/
+|   |   |   ├── NLOS_static/
 │   │   ├── Rm501/
 │   │   │   └── .gitkeep
+|   |   |   ├── LOS_moving/
+|   |   |   ├── LOS_static/
+|   |   |   ├── NLOS_static_A/
+|   |   |   ├── NLOS_static_B/
+|   |   |   ├── NLOS_static_C/
 │   │   └── Rm502/
 │   │       └── .gitkeep
+|   |       ├── NLOS_static_A/
+|   |       ├── NLOS_static_B/
+|   |       ├── NLOS_static_C/
+|   |       ├── NLOS_static_D/
 │   └── Tx/
 │       ├── IMCS07/
 │       │   └── .gitkeep
