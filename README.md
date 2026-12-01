@@ -14,7 +14,7 @@ The current dataset contains **more than 44,000 valid data samples**, covering *
 
 ## Highlights
 
-- **Real-world U6G measurements:** Wireless data acquired from an actual transmission-and-reception platform, rather than generated solely by simulation. It is kind of real physical environment dataset for ingestion to get measurements.
+- **Real-world U6G measurements:** Wireless data acquired from an actual transmission-and-reception platform, rather than generated solely by simulation. It is kind of real physical environment dataset for ingestion to get more accurate outcomes.
 - **Three data modalities:** Wireless signals, camera images, and LiDAR point clouds, with alignment information provided for applicable acquisition batches.
 - **Diverse indoor conditions:** Measurements from office rooms and a corridor, including line-of-sight (LoS), non-line-of-sight (NLoS), static, and moving conditions.
 - **Lower-level wireless data:** Received frequency-domain OFDM symbols support research beyond channel-only datasets, including AI-based receiver processing.
