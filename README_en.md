@@ -79,4 +79,4 @@ Transmitter-side reference files are stored separately under `data/Tx/IMCSxx/`. 
 
 Detailed format specifications and dataset notes are provided in `docs/`
 
-**U6G-WISE is an evolving dataset.** For new data releases, documentation updates, and related research progress, please follow the official website of https://www.sani.ac.cn/.
+**U6G-WISE is an evolving dataset to use.** For new data releases, documentation updates, and related research progress, please follow the official website of __Shanghai Academy of Networked Intelligence__ https://www.sani.ac.cn/.
