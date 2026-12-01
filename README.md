@@ -2,6 +2,8 @@
 
 The current repo contains a Real-World Multimodal Dataset for Wireless AI Research in the Upper 6 GHz Band (U6G) case.
 
+## Details
+
 **A Real-World Multimodal Dataset for Wireless AI Research in the Upper 6 GHz Band**
 
 U6G-WISE (Wireless, Imaging, and Spatial Sensing of Environments) is an open dataset collected in real indoor environments in the upper 6 GHz (U6G) band. It brings together wireless measurements, camera images, and LiDAR point clouds to support research on wireless AI using real-world data.
