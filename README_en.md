@@ -27,6 +27,8 @@ U6G-WISE/
 │   └── acquisition_config.csv
 ├── docs/
 ├── examples/
+    ├── multimodal/
+    ├── wireless/
 └── data/
     ├── Indoor/
     │   ├── Corridor/
