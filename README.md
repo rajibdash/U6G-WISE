@@ -79,7 +79,9 @@ U6G-WISE/
 
 The `.gitkeep` files preserve empty dataset directories in Git. Download the full dataset archives using `URL.txt`.
 
-For the expected extracted dataset layout and file-naming rules, see `docs/dataset_structure_en.md`.
+The release links in `URL.txt` also retain references to `README_en.md` and `README_zh.md`, plus documentation such as `docs/dataset_structure_zh.md`, even when those files are not tracked in the Git tree above.
+
+For the expected extracted dataset layout and file-naming rules, see `docs/dataset_structure_en.md` (or `docs/dataset_structure_zh.md`).
 
 ### Receive-side data
 
