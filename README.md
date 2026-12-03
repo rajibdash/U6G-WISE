@@ -95,7 +95,7 @@ The `.gitkeep` files preserve empty dataset directories in Git. Download the ful
 
 The release links in `URL.txt` also retain references to `README_en.md` and `README_zh.md`, plus documentation such as `docs/dataset_structure_zh.md`, even when those files are not tracked in the Git tree above.
 
-For the expected extracted dataset layout and file-naming rules, see `docs/dataset_structure_en.md` (or `docs/dataset_structure_zh.md`).
+For the expected extracted dataset layout and file-naming rules, see `docs/dataset_structure_en.md`.
 
 ### Receive-side data
 
